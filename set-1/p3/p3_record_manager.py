@@ -4,7 +4,6 @@
 # Date: November 28, 2026
 
 def add_student(students):
-    # title() makes "juan cruz" and "Juan Cruz" the same name
     name = input("Enter the student name to add: ").strip().title()
     if name == "":
         print("Name cannot be empty.")
@@ -37,7 +36,7 @@ def search_student(students):
 
 
 def display_students(students):
-    names = sorted(students)    # sorted() gives an alphabetical list
+    names = sorted(students)    
     if len(names) == 0:
         print("There are no students yet.")
     else:
@@ -59,7 +58,7 @@ def show_menu():
 
 
 def main():
-    students = set()    # a set does not allow duplicates
+    students = set()    
     choice = ""
     while choice != "5":
         show_menu()
