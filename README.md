@@ -34,19 +34,20 @@ Requires Python 3. Run each command from the root folder of this repository
 ## Screenshots
 
 ### P1: Student Grade Calculator
-![P1 sample run](set-1/p1/screenshots/p1_sample_run.png)
+![P1 sample run](set-1/p1/screenshots/sample_run.png)
 
 ### P2: Custom Module
 ![P2 output](set-1/p2/screenshots/p2_output.png)
 
-### P3: Student Record Manager
+### P3: Student Record Manager  
 ![P3 add and duplicate prevention](set-1/p3/screenshots/p3_add_and_duplicate.png)
-![P3 search](set-1/p3/screenshots/p3_search.png)
-![P3 remove](set-1/p3/screenshots/p3_remove.png)
 ![P3 display](set-1/p3/screenshots/p3_display.png)
+![P3 remove](set-1/p3/screenshots/p3_remove.png)
+![P3 search](set-1/p3/screenshots/p3_search.png)
 
 ### P4: Safe Menu Program
-![P4 invalid number](set-1/p4/screenshots/p4_invalid_number.png)
 ![P4 division by zero](set-1/p4/screenshots/p4_division_by_zero.png)
 ![P4 missing file](set-1/p4/screenshots/p4_missing_file.png)
+![P4 invalid number](set-1/p4/screenshots/p4_invalid_number.png)
 ![P4 invalid menu choice](set-1/p4/screenshots/p4_invalid_menu.png)
+
