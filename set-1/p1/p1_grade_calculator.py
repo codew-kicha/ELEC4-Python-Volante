@@ -46,7 +46,6 @@ def get_status(grades):
         return "FAILED"
 
 def view_results(name, grades):
-    # Only this function prints the results
     if len(grades) == 0:
         print("No grades yet. Choose option 1 first.")
     else:
