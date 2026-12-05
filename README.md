@@ -72,7 +72,7 @@ Requires Python 3. Run each command from the root folder of this repository
 ![P5 update](set-2/p5/screenshots/p5_update.png)
 
 ### P6: Recursion Toolkit
-![P6 recursion](set-2/p6/screenshots/p6_recursion.png)
+![P6 recursion](set-2/p6/screenshots/p6_recursions.png)
 
 ### P7: Classes and Objects
 ![P7 output](set-2/p7/screenshots/p7_output.png)
